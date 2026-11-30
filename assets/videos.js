@@ -1,0 +1,64 @@
+/* Daftar video portfolio.
+   Menambah video: taruh file di assets/video/, thumbnail di assets/poster/,
+   preview pendek (opsional) di assets/preview/, semuanya dengan nama = id,
+   lalu tambahkan satu entri di bawah. */
+/* sec = section halaman ("motion" atau "editing"). vertical = video 9:16. */
+window.VIDEO_GROUPS = [
+  { sec: "motion", key: "opening", label: "Opening & Event" },
+  { sec: "motion", key: "kv", label: "Key Visual & LED" },
+  { sec: "motion", key: "promo", label: "Iklan & Promo" },
+  { sec: "motion", key: "explainer", label: "Explainer" },
+  { sec: "motion", key: "story", label: "Story Vertikal", vertical: true },
+  { sec: "editing", key: "event", label: "After Event" },
+  { sec: "editing", key: "company", label: "Video Perusahaan & Booth" },
+  { sec: "editing", key: "reels", label: "Konten Vertikal", vertical: true }
+];
+
+window.VIDEOS = [
+  { id: "telkomsel-iqiyi-opening", g: "opening", t: "Telkomsel × iQIYI Opening", dur: 75, d: "Video pembuka untuk kolaborasi Telkomsel dan iQIYI." },
+  { id: "opening-dj-moskilove", g: "opening", t: "Opening DJ Moskilove", dur: 51, d: "Video pembuka dengan visual luar angkasa, bawah laut, dan lautan, dipandu teks narasi." },
+  { id: "parrot-opening-ceremony", g: "opening", t: "Parrot Opening Ceremony", dur: 61, d: "Opening ceremony Parrot: partikel emas, teks pembuka, dan perkenalan tim chef." },
+  { id: "telkomsel-enterprise-opening", g: "opening", t: "Telkomsel Enterprise Opening", dur: 52, d: "Video pembuka Telkomsel Enterprise untuk acara kolaborasi ekosistem keuangan digital di Bali, 2024." },
+  { id: "asosiasi-mbg-opening", g: "opening", t: "Asosiasi MBG Opening", dur: 31, d: "Animasi pembuka Halal Bi Halal Asosiasi MBG Indonesia bertema lentera dan awan." },
+
+  { id: "kv-telkomsel-iqiyi", g: "kv", t: "KV Telkomsel × iQIYI", dur: 10, d: "Key visual bergerak untuk acara Shining Collaboration, 2025." },
+  { id: "kv-pln-nusantara", g: "kv", t: "KV PLN Nusantara", dur: 15, fit: true, d: "Key visual animasi Excellence Fest untuk PLN Nusantara Power Services." },
+  { id: "kv-telkomsel-pandawa", g: "kv", t: "KV Telkomsel Pandawa", dur: 14, d: "Key visual Pandawa Project 2025 #TerdepanDanJuara, Yogyakarta." },
+  { id: "kv-mbg", g: "kv", t: "KV Asosiasi MBG", dur: 15, d: "Key visual animasi Halal bi Halal Asosiasi MBG Indonesia, Surabaya 2026." },
+  { id: "walikota-malang-funwalk", g: "kv", t: "Sambutan Walikota Malang", dur: 18, fit: true, d: "Visual layar lebar untuk sesi sambutan Walikota Malang." },
+
+  { id: "animasi-food", g: "promo", t: "Food Motion Promo", dur: 15, d: "Promo makanan dengan burger, donat, dan bahan yang beterbangan." },
+  { id: "animasi-product", g: "promo", t: "Product Showcase", dur: 29, d: "Showcase produk seperti headset, sneakers, dan jam tangan dalam satu gaya kartu." },
+  { id: "shoes-promo", g: "promo", t: "Jonson Shoes Promo", dur: 5, d: "Iklan singkat sepatu dengan tipografi besar dan latar oranye." },
+
+  { id: "explainer-top-mama", g: "explainer", t: "Top Mama Explainer", dur: 62, d: "Menjelaskan alur dan ekosistem Top Mama, dari brand dan pesanan sampai Mom Jastiper." },
+  { id: "explainer-vpn", g: "explainer", t: "Cara Kerja VPN", dur: 30, d: "Menjelaskan bagaimana VPN melindungi data dari peretas." },
+  { id: "explainer-edutech", g: "explainer", t: "EduTech Explainer", dur: 77, d: "Explainer tentang kendala kuliah daring dan aktivitas perkuliahan online." },
+  { id: "explainer-dental-care", g: "explainer", t: "OrthoSmile Dental Care", dur: 544, d: "Edukasi pasien: panduan sebelum, saat, dan sesudah tindakan gigi." },
+  { id: "explainer-kansai-paint", g: "explainer", t: "Kansai Paint", dur: 93, d: "Panduan penyimpanan material: cold storage, gudang tertutup, dan aturan susun." },
+
+  { id: "story-open-flow", g: "story", t: "Open Flow · Ramadhan Holiday", dur: 10, d: "Versi story bergerak dari flyer program Ramadhan Holiday di Open Flow Bali." },
+  { id: "story-alun-alun-ramadhan", g: "story", t: "Alun-Alun Ramadhan 2024", dur: 15, d: "Story animasi untuk acara Alun-Alun Ramadhan 2024." },
+  { id: "story-bocoa-jimbaran", g: "story", t: "Bocoa Jimbaran", dur: 10, d: "Story promosi villa Bocoa di Jimbaran, Bali." },
+
+  { id: "after-event-telkomsel-rajawali", g: "event", t: "Telkomsel Divisi Rajawali", dur: 194, d: "Aftermovie divisi Rajawali: konvoi Simpati, footage drone persawahan, dan sesi kebersamaan." },
+  { id: "after-event-telkomsel-area-2", g: "event", t: "Telkomsel Area 2", dur: 260, d: "Dokumentasi acara: sesi dalam ruangan, kegiatan luar ruang di kebun teh, dan foto bersama." },
+  { id: "after-event-gojek", g: "event", t: "After Event Gojek", dur: 226, d: "Aftermovie dengan suasana mitra driver, footage udara, dan wawancara." },
+  { id: "after-event-hipmi", g: "event", t: "After Event HIPMI", dur: 91, d: "Dokumentasi #HIPMIJATIMAKSI: kedatangan tamu, panggung, dan suasana ballroom." },
+  { id: "after-event-outing-pln", g: "event", t: "Outing PLN", dur: 308, d: "Aftermovie outing: perjalanan, sesi bersama, malam hiburan, senam, dan foto bersama." },
+  { id: "after-event-pln", g: "event", t: "Fit Walk PLN Nusantara", dur: 136, d: "Dokumentasi Fit Walk dan LiveFit PLN Nusantara Power Services." },
+  { id: "after-event-soffel-enesis", g: "event", t: "Soffel × Enesis", dur: 102, d: "Dokumentasi acara launching gerakan berantas nyamuk." },
+
+  { id: "video-clip-pln-nusantara", g: "company", t: "Video Klip PLN Nusantara", dur: 206, fit: true, d: "Video klip paduan suara karyawan dengan lirik di layar." },
+  { id: "hut-pln-nusantara", g: "company", t: "HUT PLN Nusantara", dur: 60, d: "Video perjalanan perusahaan untuk HUT ke-24 PLN Nusantara Power Services." },
+  { id: "video-asosiasi-mbg", g: "company", t: "Opening Asosiasi MBG", dur: 162, d: "Video pembuka dengan footage produksi, kegiatan lapangan, dan sebaran lokasi." },
+  { id: "booth-dunia-games", g: "company", t: "Booth Dunia Games Telkomsel", dur: 51, d: "Video booth development Dunia Games Telkomsel di Cooltura Cirebon." },
+
+  { id: "reel-c2-basic", g: "reels", t: "C2 Basic Outfitters", dur: 15, d: "Konten fashion vertikal untuk C2 Basic Outfitters." },
+  { id: "reel-bakmie-saudagar", g: "reels", t: "Toko Bakmie Saudagar", dur: 21, d: "Reels kuliner: rekomendasi bakmie di Surabaya." },
+  { id: "reel-bakmie-saudagar-pov", g: "reels", t: "Bakmie Saudagar · After Rain", dur: 16, d: "Reels POV makan di Toko Bakmie Saudagar setelah hujan." }
+];
+
+/* Urutan potongan di showreel (sesuai file assets/video/showreel.mp4). */
+window.REEL = ["telkomsel-iqiyi-opening", "animasi-food", "opening-dj-moskilove", "kv-telkomsel-iqiyi", "animasi-product",
+  "parrot-opening-ceremony", "shoes-promo", "kv-pln-nusantara", "explainer-vpn", "asosiasi-mbg-opening"];
