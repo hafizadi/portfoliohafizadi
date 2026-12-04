@@ -154,6 +154,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .grid-graphic{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
 .grid-graphic .work{grid-column:span 4}
 .grid-graphic .work:nth-child(-n+2){grid-column:span 6}
+.grid-graphic .work:nth-child(n+12){grid-column:span 3}
 .grid-graphic .work-img{aspect-ratio:16/9}
 @media(min-width:921px){.grid-graphic .work:nth-child(n+3) .work-title{font-size:19px}}
 
