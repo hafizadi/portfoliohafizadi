@@ -61,7 +61,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero-photo{position:relative;align-self:end;display:flex;align-items:flex-end;justify-content:center;padding-top:40px}
 .hero-photo:before{content:"";position:absolute;left:4%;right:4%;bottom:0;height:80%;border-radius:999px 999px 0 0;background:var(--shade)}
-.hero-photo:after{content:"";position:absolute;left:0;top:26%;width:74px;height:74px;border-radius:50%;background:var(--black)}
 .hero-photo img{position:relative;z-index:1;width:100%;max-width:470px;height:auto;filter:grayscale(1) contrast(1.05)}
 .hero-photo figcaption{position:absolute;right:0;top:36px;font:500 12px var(--mono);letter-spacing:.06em;color:var(--muted)}
 
@@ -256,7 +255,6 @@ dialog::backdrop{background:rgba(17,18,24,.72);backdrop-filter:blur(6px)}
   .hero-text{padding:40px 0 12px}
   .hero-photo{max-width:420px;width:100%;justify-self:center}
   .hero-photo figcaption{display:none}
-  .hero-photo:after{width:56px;height:56px}
   .v-grid,.v-grid[data-count]{grid-template-columns:repeat(2,1fr)}
   .v-grid[data-count] .vc:nth-child(n){grid-column:auto}
   .v-grid:not([data-count="4"]) .vc:first-child:nth-child(n){grid-column:1/-1}
