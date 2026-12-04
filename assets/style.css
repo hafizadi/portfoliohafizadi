@@ -152,11 +152,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .work .chips{margin-top:12px}
 
 .grid-graphic{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
-.grid-graphic .work{grid-column:span 3}
-.grid-graphic .work:nth-child(-n+5){grid-column:span 4}
+.grid-graphic .work{grid-column:span 4}
 .grid-graphic .work:nth-child(-n+2){grid-column:span 6}
 .grid-graphic .work-img{aspect-ratio:16/9}
-@media(min-width:921px){.grid-graphic .work:nth-child(n+6) .work-title{font-size:18px}.grid-graphic .work:nth-child(n+6) .work-cap{padding:14px 16px 18px}}
+@media(min-width:921px){.grid-graphic .work:nth-child(n+3) .work-title{font-size:19px}}
 
 .grid-uiux{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .grid-uiux .work-img{aspect-ratio:4/3}
