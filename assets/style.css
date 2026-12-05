@@ -133,8 +133,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dur{position:absolute;right:12px;bottom:12px;font:500 12px var(--mono);background:rgba(0,0,0,.72);color:#fff;border-radius:6px;padding:2px 8px;z-index:1}
 .vc-title{display:block;font-weight:700;font-size:17px;letter-spacing:-.02em;line-height:1.35;margin-top:14px}
 .vc-desc{display:block;color:var(--muted);font-size:14px;line-height:1.55;margin-top:2px}
-.v-group.vertical .v-grid{grid-template-columns:repeat(auto-fit,minmax(200px,270px));justify-content:center;gap:30px 18px}
-.v-group.vertical .v-grid .vc:nth-child(n){grid-column:auto}
+.v-group.vertical .v-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:30px 18px}
+.v-group.vertical .v-grid .vc{flex:0 0 calc((100% - 72px) / 5);max-width:270px}
 .v-group.vertical .vc-media{aspect-ratio:9/16;border-radius:20px}
 .noscript{margin-top:20px}
 
@@ -255,8 +255,7 @@ dialog::backdrop{background:rgba(17,18,24,.72);backdrop-filter:blur(6px)}
   .v-grid,.v-grid[data-count]{grid-template-columns:repeat(2,1fr)}
   .v-grid[data-count] .vc:nth-child(n){grid-column:auto}
   .v-grid:not([data-count="4"]) .vc:first-child:nth-child(n){grid-column:1/-1}
-  .v-group.vertical .v-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .v-group.vertical .vc:first-child:nth-child(n){grid-column:auto}
+  .v-group.vertical .v-grid .vc{flex-basis:calc((100% - 36px) / 3)}
   .grid-graphic{grid-template-columns:repeat(2,1fr)}
   .grid-graphic .work:nth-child(n){grid-column:auto}
   .grid-graphic .work:first-child{grid-column:1/-1}
@@ -282,8 +281,8 @@ dialog::backdrop{background:rgba(17,18,24,.72);backdrop-filter:blur(6px)}
   .filters button{flex:none}
   .v-grid,.v-grid[data-count],.grid-graphic,.grid-uiux,.skills,.edu{grid-template-columns:1fr}
   .grid-graphic .work:first-child{grid-column:auto}
-  .v-group.vertical .v-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;justify-content:flex-start;gap:14px;padding:4px 4px 28px}
-  .v-group.vertical .vc{flex:0 0 68%;scroll-snap-align:start}
+  .v-group.vertical .v-grid{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;justify-content:flex-start;gap:14px;padding:4px 4px 28px}
+  .v-group.vertical .v-grid .vc{flex:0 0 68%;max-width:none;scroll-snap-align:start}
   .steps{grid-template-columns:1fr}
   .awards li{grid-template-columns:1fr;gap:4px}
   .contact .wrap>.contact-card{padding:56px 22px 40px;border-radius:24px}
