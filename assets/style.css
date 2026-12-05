@@ -133,8 +133,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dur{position:absolute;right:12px;bottom:12px;font:500 12px var(--mono);background:rgba(0,0,0,.72);color:#fff;border-radius:6px;padding:2px 8px;z-index:1}
 .vc-title{display:block;font-weight:700;font-size:17px;letter-spacing:-.02em;line-height:1.35;margin-top:14px}
 .vc-desc{display:block;color:var(--muted);font-size:14px;line-height:1.55;margin-top:2px}
-.v-group.vertical .v-grid{grid-template-columns:repeat(3,minmax(0,300px));justify-content:center}
-.v-group.vertical .vc{grid-column:auto}
+.v-group.vertical .v-grid{grid-template-columns:repeat(auto-fit,minmax(200px,270px));justify-content:center;gap:30px 18px}
+.v-group.vertical .v-grid .vc:nth-child(n){grid-column:auto}
 .v-group.vertical .vc-media{aspect-ratio:9/16;border-radius:20px}
 .noscript{margin-top:20px}
 
