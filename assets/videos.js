@@ -56,7 +56,8 @@ window.VIDEOS = [
 
   { id: "reel-c2-basic", g: "reels", t: "C2 Basic Outfitters", dur: 15, d: "Konten fashion vertikal untuk C2 Basic Outfitters." },
   { id: "reel-bakmie-saudagar", g: "reels", t: "Toko Bakmie Saudagar", dur: 21, d: "Reels kuliner: rekomendasi bakmie di Surabaya." },
-  { id: "reel-bakmie-saudagar-pov", g: "reels", t: "Bakmie Saudagar · After Rain", dur: 16, d: "Reels POV makan di Toko Bakmie Saudagar setelah hujan." }
+  { id: "reel-bakmie-saudagar-pov", g: "reels", t: "Bakmie Saudagar · After Rain", dur: 16, d: "Reels POV makan di Toko Bakmie Saudagar setelah hujan." },
+  { id: "reel-lets-play-christmas", g: "reels", t: "Let's Play · Christmas", dur: 19, d: "Konten vertikal bertema Natal: tas berjatuhan di atas latar kota bersalju, dibuka dengan teks pixel \"Let's Play\"." }
 ];
 
 /* Urutan potongan di showreel (sesuai file assets/video/showreel.mp4). */
