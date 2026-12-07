@@ -136,7 +136,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .v-group.vertical .v-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:30px 18px}
 .v-group.vertical .v-grid .vc{flex:0 0 calc((100% - 72px) / 5);max-width:270px}
 .v-group.vertical .vc-media{aspect-ratio:9/16;border-radius:20px}
-@media(min-width:961px){.v-group.vertical .v-grid[data-count="6"] .vc{flex-basis:calc((100% - 36px) / 3)}.v-group.vertical .v-grid[data-count="7"] .vc,.v-group.vertical .v-grid[data-count="8"] .vc{flex-basis:calc((100% - 54px) / 4)}}
+@media(min-width:961px){.v-group.vertical .v-grid[data-count="6"]{max-width:846px;margin-inline:auto}.v-group.vertical .v-grid[data-count="7"],.v-group.vertical .v-grid[data-count="8"]{max-width:1134px;margin-inline:auto}.v-group.vertical .v-grid[data-count="6"] .vc{flex-basis:calc((100% - 36px) / 3)}.v-group.vertical .v-grid[data-count="7"] .vc,.v-group.vertical .v-grid[data-count="8"] .vc{flex-basis:calc((100% - 54px) / 4)}}
 .noscript{margin-top:20px}
 
 /* image works */
