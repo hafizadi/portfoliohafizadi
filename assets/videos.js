@@ -40,6 +40,8 @@ window.VIDEOS = [
   { id: "story-open-flow", g: "story", t: "Open Flow · Ramadhan Holiday", dur: 10, d: "Versi story bergerak dari flyer program Ramadhan Holiday di Open Flow Bali." },
   { id: "story-alun-alun-ramadhan", g: "story", t: "Alun-Alun Ramadhan 2024", dur: 15, d: "Story animasi untuk acara Alun-Alun Ramadhan 2024." },
   { id: "story-bocoa-jimbaran", g: "story", t: "Bocoa Jimbaran", dur: 10, d: "Story promosi villa Bocoa di Jimbaran, Bali." },
+  { id: "story-gym-direct-teaser", g: "story", t: "Gym Direct · Showroom Teaser", dur: 25, d: "Story teaser showroom Gym Direct dengan transisi glitch, sorotan rak dan mesin, ditutup logo brand." },
+  { id: "story-gym-direct-discover", g: "story", t: "Gym Direct · Discover Harison", dur: 30, d: "Story pengenalan peralatan Harison: rangka baja, detail produk, dan caption penjelas." },
 
   { id: "after-event-telkomsel-rajawali", g: "event", t: "Telkomsel Divisi Rajawali", dur: 194, d: "Aftermovie divisi Rajawali: konvoi Simpati, footage drone persawahan, dan sesi kebersamaan." },
   { id: "after-event-telkomsel-area-2", g: "event", t: "Telkomsel Area 2", dur: 260, d: "Dokumentasi acara: sesi dalam ruangan, kegiatan luar ruang di kebun teh, dan foto bersama." },
@@ -58,7 +60,10 @@ window.VIDEOS = [
   { id: "reel-bakmie-saudagar", g: "reels", t: "Toko Bakmie Saudagar", dur: 21, d: "Reels kuliner: rekomendasi bakmie di Surabaya." },
   { id: "reel-bakmie-saudagar-pov", g: "reels", t: "Bakmie Saudagar · After Rain", dur: 16, d: "Reels POV makan di Toko Bakmie Saudagar setelah hujan." },
   { id: "reel-lets-play-christmas", g: "story", t: "Let's Play · Christmas", dur: 19, d: "Story vertikal bertema Natal: tas berjatuhan di atas latar kota bersalju, dibuka dengan teks pixel \"Let's Play\"." },
-  { id: "reel-talking-head", g: "reels", t: "Talking Head · Infinite Creations", dur: 66, d: "Video talking head vertikal untuk Infinite Creations dengan caption kinetik per kata, tipografi serif aksen, dan sisipan layout poster hitam-putih." }
+  { id: "reel-talking-head", g: "reels", t: "Talking Head · Infinite Creations", dur: 66, d: "Video talking head vertikal untuk Infinite Creations dengan caption kinetik per kata, tipografi serif aksen, dan sisipan layout poster hitam-putih." },
+  { id: "reel-gym-direct-equipment", g: "reels", t: "Gym Direct · Equipment Detail", dur: 28, d: "Reels sorotan detail alat gym: plat beban, kabel, dan rak, dengan transisi cepat." },
+  { id: "reel-gym-direct-showroom", g: "reels", t: "Gym Direct · New Showroom Journey", dur: 45, d: "Reels perjalanan showroom baru Gym Direct, dari persiapan hingga instalasi alat satu per satu." },
+  { id: "reel-gym-direct-expo", g: "reels", t: "Gym Direct · AusFitness Expo", dur: 19, d: "Reels rekap booth Gym Direct di AusFitness Expo beserta info jam buka showroom." }
 ];
 
 /* Urutan potongan di showreel (sesuai file assets/video/showreel.mp4). */
