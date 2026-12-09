@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero-photo{position:relative;align-self:end;display:flex;align-items:flex-end;justify-content:center;padding-top:40px}
 .hero-photo:before{content:"";position:absolute;left:4%;right:4%;bottom:0;height:80%;border-radius:999px 999px 0 0;background:var(--blue)}
-.hero-photo img{position:relative;z-index:1;width:100%;max-width:470px;height:auto;filter:grayscale(1) contrast(1.08)}
+.hero-photo img{position:relative;z-index:1;width:100%;max-width:470px;height:auto}
 .hero-photo figcaption{position:absolute;right:0;top:36px;font:500 12px var(--mono);letter-spacing:.06em;color:var(--muted)}
 
 /* showreel */
@@ -195,8 +195,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
 .about-photo{background:var(--blue);border-radius:999px 999px 24px 24px;overflow:hidden;padding-top:34px}
-.about-photo img{width:100%;height:auto;filter:grayscale(1) contrast(1.05);transition:filter .5s}
-.about-photo:hover img{filter:none}
+.about-photo img{width:100%;height:auto}
 .about h2{font-size:clamp(28px,3.4vw,44px);line-height:1.16;letter-spacing:-.04em}
 .about-text{color:var(--muted);margin:20px 0 30px;max-width:62ch}
 .edu{display:grid;grid-template-columns:1fr 1fr;gap:24px}
