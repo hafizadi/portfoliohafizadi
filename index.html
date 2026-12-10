@@ -5,26 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hafiz Adi Prakasha — Graphic, Motion &amp; UI/UX Designer</title>
 <meta name="description" content="Portfolio Hafiz Adi Prakasha: motion graphic, video editing, desain grafis, dan UI/UX. Graphic Designer dan Multimedia Specialist di Surabaya.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0b0b0a">
 <meta property="og:title" content="Hafiz Adi Prakasha — Portfolio">
 <meta property="og:description" content="Motion graphic, video editing, desain grafis, dan UI/UX.">
 <meta property="og:image" content="assets/poster/showreel.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261209b">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20261213">
+<link rel="stylesheet" href="assets/motion.css?v=10">
+<script>(function(){try{var d=document.documentElement;if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("mo");if(!sessionStorage.getItem("intro")&&!location.hash)d.classList.add("has-intro")}catch(e){}})()</script>
 </head>
 <body>
+<div class="intro" aria-hidden="true"><div class="intro-top"></div><div class="intro-bot"></div><div class="intro-cross"></div><div class="intro-hud"><div class="intro-num"><b>00</b><sup>%</sup></div><div class="intro-meta"><b>REC</b><span class="intro-tc">00:00:00:00</span><span>Hafiz Adi Prakasha</span></div></div><div class="intro-bar"></div></div>
 <a class="skip" href="#grafis">Langsung ke karya</a>
 
 <header class="top" id="top">
   <div class="wrap top-in">
-    <a class="logo" href="#home"><i aria-hidden="true"></i>Hafiz Adi Prakasha</a>
+    <a class="logo" href="#home"><b>Hafiz Adi Prakasha</b><span>/ Graphic &amp; Motion Designer</span></a>
     <nav id="nav" aria-label="Navigasi utama">
       <a href="#grafis">Desain Grafis</a><a href="#motion">Motion</a><a href="#editing">Video Editing</a><a href="#uiux">UI/UX</a><a href="#pengalaman">Pengalaman</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
     </nav>
-    <a class="btn btn-primary btn-sm top-cta" href="mailto:hafizadip1@gmail.com">Hubungi saya</a>
+    <a class="btn btn-line btn-sm top-cta" href="mailto:hafizadip1@gmail.com">Hubungi saya &rarr;</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><span></span><span></span></button>
   </div>
   <div class="playhead" aria-hidden="true"></div>
@@ -32,21 +35,23 @@
 
 <main>
 <section id="home" class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="status"><i aria-hidden="true"></i>Terbuka untuk kolaborasi · 2026</p>
-      <h1>Hafiz Adi<br>Prakasha<em>.</em></h1>
+  <div class="hero-stage">
+    <div class="trail" aria-hidden="true"></div>
+    <p class="hero-note l">/Desain grafis, motion<br>&amp; UI/UX</p>
+    <h1>Hafiz Adi<br><em>Prakasha</em></h1>
+    <p class="hero-note r">/Surabaya<br>Indonesia &middot; 2026</p>
+    <p class="hero-rec"><span class="rec"><i></i>REC</span><span class="tc">00:00:00:00</span></p>
+  </div>
+  <div class="hero-foot">
+    <div>
+      <p class="status"><i aria-hidden="true"></i>Terbuka untuk kolaborasi</p>
       <p class="roles">Graphic Designer <b>/</b> Multimedia Specialist <b>/</b> UI/UX Designer</p>
-      <p class="lead">Saya berfokus menciptakan desain visual yang menarik, komunikatif, dan memiliki karakter kuat, didukung pengalaman lebih dari 3 tahun di bidang graphic design dan visual production.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#motion">Tonton karya video</a>
-        <a class="btn btn-line" href="#grafis">Lihat desain &amp; UI/UX</a>
-      </div>
     </div>
-    <figure class="hero-photo">
-      <img src="assets/img/profile.webp" alt="Foto Hafiz Adi Prakasha" width="760" height="950" fetchpriority="high">
-      <figcaption>Surabaya, Indonesia</figcaption>
-    </figure>
+    <p class="lead">Saya berfokus menciptakan desain visual yang menarik, komunikatif, dan memiliki karakter kuat, didukung pengalaman lebih dari 3 tahun di bidang graphic design dan visual production.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#motion">Tonton karya video</a>
+      <a class="btn btn-line" href="#grafis">Lihat desain &amp; UI/UX</a>
+    </div>
   </div>
 </section>
 
@@ -71,7 +76,7 @@
 
     <dl class="facts">
       <div><dt>Tahun pengalaman</dt><dd>3+</dd></div>
-      <div><dt>Video motion &amp; editing</dt><dd>35</dd></div>
+      <div><dt>Video motion &amp; editing</dt><dd>42</dd></div>
       <div><dt>Showcase UI/UX</dt><dd>6</dd></div>
       <div><dt>Perusahaan &amp; tim</dt><dd>5</dd></div>
     </dl>
@@ -248,12 +253,12 @@
   </div>
 </section>
 
-<section id="tentang" class="sec">
+<section id="tentang" class="sec about-sec">
   <div class="wrap">
     <div class="about">
       <figure class="about-photo"><img src="assets/img/profile.webp" alt="Hafiz Adi Prakasha" width="760" height="950" loading="lazy"></figure>
-      <div>
-        <h2>Graphic Designer dengan keahlian UI/UX, motion graphic, dan produksi konten digital.</h2>
+      <div class="about-body">
+        <h2>Graphic Designer dengan keahlian <em>UI/UX, motion graphic,</em> dan produksi konten digital.</h2>
         <p class="about-text">Dengan pengalaman lebih dari 3 tahun di bidang graphic design, saya mengerjakan berbagai kebutuhan visual mulai dari branding, media sosial, campaign, hingga motion graphic dan video. Terbiasa mengembangkan ide menjadi karya visual yang kreatif, konsisten, dan komunikatif.</p>
         <div class="edu">
           <div><h3>Universitas Siber Asia</h3><p>S1 Teknik Informatika · Jakarta</p><p class="meta">2022 – 2026 · IPK 3.88 / 4.00</p></div>
@@ -270,23 +275,29 @@
 </section>
 
 <section id="kontak" class="contact">
-  <div class="wrap">
-    <div class="contact-card">
-    <h2>Punya project?<br>Mari ngobrol.</h2>
-    <p>Terbuka untuk kolaborasi kreatif dan berbagai project desain.</p>
+  <div class="contact-card">
+    <p class="contact-kicker">/Kolaborasi &amp; project baru</p>
+    <h2>Punya project?<br><em>Mari ngobrol.</em></h2>
+    <p class="sub">Terbuka untuk kolaborasi kreatif dan berbagai project desain.</p>
     <div class="actions">
       <a class="btn btn-white" href="mailto:hafizadip1@gmail.com">Email saya</a>
       <a class="btn btn-line-white" href="https://wa.me/6283846852765" target="_blank" rel="noopener">Chat WhatsApp</a>
       <button type="button" class="btn btn-line-white" id="copy-mail" data-mail="hafizadip1@gmail.com">Salin alamat email</button>
     </div>
-    <p class="contact-meta">hafizadip1@gmail.com &nbsp;· <span style="white-space:nowrap">0838 4685 2765</span></p>
+    <p class="contact-meta">hafizadip1@gmail.com &nbsp;&middot; <span style="white-space:nowrap">0838 4685 2765</span></p>
     <p class="sr-only" role="status" id="copy-status"></p>
-    </div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Hafiz Adi Prakasha</span><span>Surabaya, Indonesia</span><a href="#home">Kembali ke atas ↑</a></div></footer>
+<footer>
+  <div class="foot-grid">
+    <div><h4>Studio</h4><p>Graphic designer dan multimedia specialist di Surabaya. Terbuka untuk project jarak jauh maupun tatap muka.</p></div>
+    <div><h4>Indeks</h4><a href="#grafis">Desain Grafis</a><a href="#motion">Motion &amp; Video</a><a href="#editing">Video Editing</a><a href="#uiux">UI/UX Design</a><a href="#pengalaman">Pengalaman</a></div>
+    <div><h4>Kontak</h4><a href="mailto:hafizadip1@gmail.com">hafizadip1@gmail.com</a><a href="https://wa.me/6283846852765" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="foot-bar"><span>&copy; 2026 Hafiz Adi Prakasha</span><a href="#home">Kembali ke atas &uarr;</a></div>
+</footer>
 
 <dialog id="viewer" aria-labelledby="v-title">
   <div class="v-top">
@@ -315,6 +326,7 @@
 </dialog>
 
 <script src="assets/videos.js?v=20261209b"></script>
-<script src="assets/app.js?v=20261209b"></script>
+<script src="assets/app.js?v=20261214"></script>
+<script src="assets/motion.js?v=11"></script>
 </body>
 </html>

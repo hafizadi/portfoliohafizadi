@@ -308,3 +308,19 @@
     navigator.clipboard.writeText(copy.dataset.mail).then(function () { done(true); }, function () { done(false); });
   });
 })();
+
+/* Gambar yang gagal termuat (koneksi putus sesaat) dicoba lagi otomatis,
+   maksimal 3 kali dengan jeda bertambah. */
+(function () {
+  document.addEventListener("error", function (e) {
+    var im = e.target;
+    if (!im || im.tagName !== "IMG" || !im.src) return;
+    var n = +(im.dataset.retry || 0);
+    if (n >= 3) return;
+    im.dataset.retry = n + 1;
+    var base = im.src.replace(/([?&])retry=\d+&?/, "$1").replace(/[?&]$/, "");
+    setTimeout(function () {
+      im.src = base + (base.indexOf("?") < 0 ? "?" : "&") + "retry=" + (n + 1);
+    }, 700 * (n + 1));
+  }, true);
+})();
