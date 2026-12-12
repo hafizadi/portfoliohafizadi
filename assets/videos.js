@@ -11,6 +11,7 @@ window.VIDEO_GROUPS = [
   { sec: "motion", key: "story", label: "Story Vertikal", vertical: true },
   { sec: "editing", key: "event", label: "After Event" },
   { sec: "editing", key: "company", label: "Video Perusahaan & Booth" },
+  { sec: "editing", key: "drone", label: "Drone & Aerial" },
   { sec: "editing", key: "reels", label: "Konten Vertikal", vertical: true }
 ];
 
@@ -56,6 +57,9 @@ window.VIDEOS = [
   { id: "video-asosiasi-mbg", g: "company", t: "Opening Asosiasi MBG", dur: 162, d: "Video pembuka dengan footage produksi, kegiatan lapangan, dan sebaran lokasi." },
   { id: "booth-dunia-games", g: "company", t: "Booth Dunia Games Telkomsel", dur: 51, d: "Video booth development Dunia Games Telkomsel di Cooltura Cirebon." },
 
+  { id: "drone-olive-branch", g: "drone", t: "The Olive Branch · Drone View", dur: 43, d: "Pengambilan gambar drone di The Olive Branch, Taman Dayu: bangunan di punggung bukit, hutan hijau, dan cakrawala berkabut." },
+  { id: "drone-tawangmangu", g: "drone", t: "Tawangmangu · Drone View", dur: 52, d: "Pengambilan gambar drone di Tawangmangu: sawah terasering, permukiman, dan perbukitan." },
+
   { id: "reel-c2-basic", g: "reels", t: "C2 Basic Outfitters", dur: 15, d: "Konten fashion vertikal untuk C2 Basic Outfitters." },
   { id: "reel-bakmie-saudagar", g: "reels", t: "Toko Bakmie Saudagar", dur: 21, d: "Reels kuliner: rekomendasi bakmie di Surabaya." },
   { id: "reel-bakmie-saudagar-pov", g: "reels", t: "Bakmie Saudagar · After Rain", dur: 16, d: "Reels POV makan di Toko Bakmie Saudagar setelah hujan." },
@@ -63,7 +67,8 @@ window.VIDEOS = [
   { id: "reel-talking-head", g: "reels", t: "Talking Head · Infinite Creations", dur: 66, d: "Video talking head vertikal untuk Infinite Creations dengan caption kinetik per kata, tipografi serif aksen, dan sisipan layout poster hitam-putih." },
   { id: "reel-gym-direct-equipment", g: "reels", t: "Gym Direct · Equipment Detail", dur: 28, d: "Reels sorotan detail alat gym: plat beban, kabel, dan rak, dengan transisi cepat." },
   { id: "reel-gym-direct-showroom", g: "reels", t: "Gym Direct · New Showroom Journey", dur: 45, d: "Reels perjalanan showroom baru Gym Direct, dari persiapan hingga instalasi alat satu per satu." },
-  { id: "reel-gym-direct-expo", g: "reels", t: "Gym Direct · AusFitness Expo", dur: 19, d: "Reels rekap booth Gym Direct di AusFitness Expo beserta info jam buka showroom." }
+  { id: "reel-gym-direct-expo", g: "reels", t: "Gym Direct · AusFitness Expo", dur: 19, d: "Reels rekap booth Gym Direct di AusFitness Expo beserta info jam buka showroom." },
+  { id: "reel-telkomsel-madura", g: "reels", t: "Telkomsel Goes to Madura", dur: 60, d: "Rekap touring Seduluran Jatim Looping de Madura: konvoi motor, footage drone jalan raya, dan jembatan di atas laut." }
 ];
 
 /* Urutan potongan di showreel (sesuai file assets/video/showreel.mp4). */

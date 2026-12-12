@@ -147,7 +147,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .v-group>h3:after{content:"";height:1px;flex:1;background:var(--line)}
 .v-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 22px}
 .vc{grid-column:span 2;text-align:left;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-width:0}
-.v-grid[data-count="5"] .vc:nth-child(-n+2),.v-grid[data-count="7"] .vc:nth-child(-n+4),.v-grid[data-count="4"] .vc{grid-column:span 3}
+.v-grid[data-count="5"] .vc:nth-child(-n+2),.v-grid[data-count="7"] .vc:nth-child(-n+4),.v-grid[data-count="4"] .vc,.v-grid[data-count="2"] .vc{grid-column:span 3}
 .vc-media{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--shade);outline:1px solid var(--line);outline-offset:-1px}
 .vc-media img,.vc-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .vc-media img{transition:transform .8s cubic-bezier(.2,.8,.1,1)}
@@ -295,7 +295,7 @@ dialog::backdrop{background:rgba(0,0,0,.86);backdrop-filter:blur(6px)}
   .hero-note{display:none}
   .v-grid,.v-grid[data-count]{grid-template-columns:repeat(2,1fr)}
   .v-grid[data-count] .vc:nth-child(n){grid-column:auto}
-  .v-grid:not([data-count="4"]) .vc:first-child:nth-child(n){grid-column:1/-1}
+  .v-grid:not([data-count="4"]):not([data-count="2"]) .vc:first-child:nth-child(n){grid-column:1/-1}
   .split,.about{grid-template-columns:1fr}
   .split>.exs{border-left:0;border-top:1px solid var(--line)}
   .sec-head.stack{position:static}
