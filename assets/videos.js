@@ -68,6 +68,10 @@ window.VIDEOS = [
   { id: "reel-gym-direct-equipment", g: "reels", t: "Gym Direct · Equipment Detail", dur: 28, d: "Reels sorotan detail alat gym: plat beban, kabel, dan rak, dengan transisi cepat." },
   { id: "reel-gym-direct-showroom", g: "reels", t: "Gym Direct · New Showroom Journey", dur: 45, d: "Reels perjalanan showroom baru Gym Direct, dari persiapan hingga instalasi alat satu per satu." },
   { id: "reel-gym-direct-expo", g: "reels", t: "Gym Direct · AusFitness Expo", dur: 19, d: "Reels rekap booth Gym Direct di AusFitness Expo beserta info jam buka showroom." },
+  { id: "reel-gym-direct-mag-grip", g: "reels", t: "Gym Direct · Power Mag Grip Pulldowns", dur: 40, d: "Reels review Harison Power Mag Grip untuk lat pulldown: detail pegangan, demo gerakan, dan caption per kata." },
+  { id: "reel-gym-direct-gravix-rm9", g: "reels", t: "Gym Direct · RMC Gravix RM9", dur: 46, d: "Reels tur alat RMC Gravix RM9: rak multifungsi dengan smith machine, dual cable, dan weight stack." },
+  { id: "reel-gym-direct-hr-g1070d", g: "reels", t: "Gym Direct · Harison HR-G1070-D", dur: 42, d: "Reels penjelasan home gym Harison HR-G1070-D: chest press, pull up, kabel, dan dip dalam satu unit." },
+  { id: "reel-gym-direct-muscle-wall", g: "reels", t: "Gym Direct · Muscle Motion Wall", dur: 39, d: "Reels pengenalan Muscle Motion Wall: dual cable di dinding dengan cermin, desain ringkas, dan dua weight stack." },
   { id: "reel-telkomsel-madura", g: "reels", t: "Telkomsel Goes to Madura", dur: 60, d: "Rekap touring Seduluran Jatim Looping de Madura: konvoi motor, footage drone jalan raya, dan jembatan di atas laut." }
 ];
 
