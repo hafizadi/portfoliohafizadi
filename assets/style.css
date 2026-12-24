@@ -163,6 +163,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .vc-title{display:block;font:400 22px/1.2 var(--serif);letter-spacing:-.015em;margin-top:14px}
 .vc:hover .vc-title{font-style:italic}
 .vc-desc{display:block;color:var(--muted);font-size:13px;line-height:1.55;margin-top:4px}
+.vc-ai{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;margin-top:14px;border:1px solid var(--line2);border-radius:999px;padding:4px 12px;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+.vc-ai:before{content:"✦";color:var(--blue-text)}
+.vc-ai+.vc-title{margin-top:10px}
 .v-group.vertical .v-grid{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;justify-content:flex-start;gap:18px;padding:8px 2px 26px;scrollbar-width:thin;scrollbar-color:var(--faint) transparent;-webkit-overflow-scrolling:touch}
 .v-group.vertical .v-grid .vc{flex:0 0 240px;scroll-snap-align:start}
 .v-group.vertical .vc-media{aspect-ratio:9/16}

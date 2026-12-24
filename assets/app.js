@@ -44,6 +44,10 @@
     media.appendChild(el("span", "play"));
     media.appendChild(el("span", "dur", time(v.dur)));
     b.appendChild(media);
+    if (v.ai) {
+      b.appendChild(el("span", "vc-ai", "Diedit dengan AI"));
+      b.setAttribute("aria-label", "Tonton " + v.t + ", durasi " + time(v.dur) + ", diedit dengan AI");
+    }
     b.appendChild(el("span", "vc-title", v.t));
     b.appendChild(el("span", "vc-desc", v.d));
     b.addEventListener("click", function () { openVideo(v.id); });
@@ -211,7 +215,7 @@
       videos.forEach(function (v) { if (v.g === g.key) pool.push(v); });
     });
     open(pool.map(function (v) {
-      return { type: "video", src: "assets/video/" + v.id + ".mp4", poster: poster(v.id), kind: groupLabel[v.g], title: v.t, desc: v.d, tags: [] };
+      return { type: "video", src: "assets/video/" + v.id + ".mp4", poster: poster(v.id), kind: groupLabel[v.g], title: v.t, desc: v.d, tags: v.ai ? ["Diedit dengan AI"] : [] };
     }), pool.indexOf(byId[id]));
   }
 

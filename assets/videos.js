@@ -12,6 +12,7 @@ window.VIDEO_GROUPS = [
   { sec: "editing", key: "event", label: "After Event" },
   { sec: "editing", key: "company", label: "Video Perusahaan & Booth" },
   { sec: "editing", key: "drone", label: "Drone & Aerial" },
+  { sec: "editing", key: "ai", label: "AI Video Editing" },
   { sec: "editing", key: "reels", label: "Konten Vertikal", vertical: true }
 ];
 
@@ -59,6 +60,9 @@ window.VIDEOS = [
 
   { id: "drone-olive-branch", g: "drone", t: "The Olive Branch · Drone View", dur: 43, d: "Pengambilan gambar drone di The Olive Branch, Taman Dayu: bangunan di punggung bukit, hutan hijau, dan cakrawala berkabut." },
   { id: "drone-tawangmangu", g: "drone", t: "Tawangmangu · Drone View", dur: 52, d: "Pengambilan gambar drone di Tawangmangu: sawah terasering, permukiman, dan perbukitan." },
+
+  { id: "ai-produk-menyebar", g: "ai", ai: true, t: "Kenapa Produk Bisa Menyebar", dur: 419, d: "Video edukasi marketing dari buku The Tipping Point: kisah Hush Puppies, orang yang tepat, pesan yang nempel, dan konteks. Grafik, ikon, dan teks mengikuti pembicara." },
+  { id: "ai-kebiasaan-baik", g: "ai", ai: true, t: "Kenapa Kebiasaan Baik Susah Bertahan", dur: 508, d: "Video edukasi dari buku Atomic Habits: goal dan sistem, habit loop, habit stacking, dan aturan dua menit, dengan motion graphic di tiap poin." },
 
   { id: "reel-c2-basic", g: "reels", t: "C2 Basic Outfitters", dur: 15, d: "Konten fashion vertikal untuk C2 Basic Outfitters." },
   { id: "reel-bakmie-saudagar", g: "reels", t: "Toko Bakmie Saudagar", dur: 21, d: "Reels kuliner: rekomendasi bakmie di Surabaya." },
